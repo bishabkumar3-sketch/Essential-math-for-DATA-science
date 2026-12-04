@@ -40,3 +40,8 @@ n = 12
 A = p * (1 + r/n)**(n*t)
 
 print(A)
+
+# Calculating continuous interest in Python
+
+A_continuous = p * exp(r*t)
+print(A_continuous)
